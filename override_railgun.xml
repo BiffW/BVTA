@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Override>
-  <!-- 标准炮弹:调整经济,可放快捷栏,提高炸药容量 -->
+  <!-- 标准炮弹:调整经济,提高炸药容量 -->
   <Item name="" identifier="railgunshell" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" botpriority="1" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="heavycrate">
     <PreferredContainer primary="railgunammoloader" amount="6" mincondition="1" />
     <PreferredContainer primary="railgunammocontainer" amount="6" mincondition="1" />
@@ -30,7 +30,7 @@
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="64,128,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Weapons/TurretsAndDepthCharges.png" sourcerect="2,91,215,33" depth="0.55" origin="0.5,0.5" />
     <Body width="215" height="30" density="30" />
-    <Holdable canbecombined="false" slots="Any,LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
       <!-- slow down the character when holding the item -->
       <StatValue stattype="MovementSpeed" value="-0.2" />
       <!-- adjust hold position when swimming -->
@@ -77,7 +77,7 @@
       <Containable items="smallitem,explosive" />
     </ItemContainer>
   </Item>
-  <!-- 核弹:调整经济,可放快捷栏,提高炸药容量 -->
+  <!-- 核弹:调整经济,提高炸药容量 -->
   <Item name="" identifier="nuclearshell" tags="railgunequipment,railgunammo,nuclearexplosive" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy" botpriority="0.2" cargocontaineridentifier="heavycrate">
     <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" />
     <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.05" />
@@ -103,7 +103,7 @@
     <InventoryIcon texture="%ModDir:2683843415%/images/nuclearshell.png" sourcerect="0,0,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Weapons/TurretsAndDepthCharges.png" sourcerect="1,131,217,33" depth="0.55" origin="0.5,0.5" />
     <Body width="215" height="30" density="35" />
-    <Holdable canbecombined="false" slots="Any,LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
       <!-- slow down the character when holding the item -->
       <StatValue stattype="MovementSpeed" value="-0.2" />
       <!-- adjust hold position when swimming -->
@@ -162,7 +162,7 @@
       <Containable items="smallitem,explosive" />
     </ItemContainer>
   </Item>
-  <!-- 刚素弹:调整经济,可放快捷栏,提高炸药容量 -->
+  <!-- 刚素弹:调整经济,提高炸药容量 -->
   <Item name="" identifier="alienshell" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy" botpriority="1.5" cargocontaineridentifier="heavycrate">
     <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" />
     <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.1" />
@@ -192,7 +192,7 @@
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="0,959,61,65" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Weapons/TurretsAndDepthCharges.png" sourcerect="1,170,216,34" depth="0.55" origin="0.5,0.5" />
     <Body width="215" height="30" density="35" />
-    <Holdable canbecombined="false" slots="Any,LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
       <!-- slow down the character when holding the item -->
       <StatValue stattype="MovementSpeed" value="-0.2" />
       <!-- adjust hold position when swimming -->
@@ -269,7 +269,7 @@
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="*0.5" />
   </Item>
-  <!-- 霰弹:调整经济,可放快捷栏,提高弹容量,加快轨道炮射速 -->
+  <!-- 霰弹:调整经济,提高弹容量,加快轨道炮射速 -->
   <Item name="" identifier="railguncanistershell" tags="railgunequipment,railgunammo,containershell" category="Weapon" linkable="true" scale="0.5" impactsoundtag="impact_metal_heavy" botpriority="1.6" cargocontaineridentifier="heavycrate">
     <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" />
     <PreferredContainer secondary="wreckrailgunammocontainer" minamount="1" maxamount="2" spawnprobability="0.2" />
@@ -299,7 +299,7 @@
     <BrokenSprite texture="Content/Items/Containers/containers2.png" sourcerect="247,127,216,34" depth="0.55" origin="0.5,0.5" maxcondition="0" />
     <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="0,447,64,64" origin="0.5,0.5" />
     <Body width="215" height="30" density="35" />
-    <Holdable canbecombined="false" slots="Any,LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
       <!-- slow down the character when holding the item -->
       <StatValue stattype="MovementSpeed" value="-0.2" />
       <!-- adjust hold position when swimming -->
@@ -326,7 +326,7 @@
       <Containable items="railguncanistershellpellet" />
     </ItemContainer>
   </Item>
-  <!-- 重力弹:可放快捷栏 -->
+  <!-- 重力弹 -->
   <Item name="" identifier="gravityshell" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="heavycrate">
     <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" />
     <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.1" />
@@ -354,7 +354,7 @@
     <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="134,899,52,52" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Weapons/TurretsAndDepthCharges.png" sourcerect="150,247,213,31" depth="0.55" origin="0.5,0.5" />
     <Body width="213" height="31" density="35" />
-    <Holdable canbecombined="false" slots="Any,LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
       <!-- slow down the character when holding the item -->
       <StatValue stattype="MovementSpeed" value="-0.2" />
       <!-- adjust hold position when swimming -->
@@ -382,7 +382,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <!-- 鱼叉弹:可放快捷栏 -->
+  <!-- 鱼叉弹 -->
   <Item name="" identifier="railgunharpoon" tags="railgunequipment,railgunammo" health="20" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="heavycrate">
     <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" />
     <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.05" />
@@ -404,7 +404,7 @@
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="576,320,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Weapons/TurretsAndDepthCharges.png" sourcerect="538,209,219,29" depth="0.55" origin="0.5,0.5" />
     <Body width="215" height="30" density="30" />
-    <Holdable canbecombined="false" slots="Any,LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
       <!-- slow down the character when holding the item -->
       <StatValue stattype="MovementSpeed" value="-0.2" />
       <!-- adjust hold position when swimming -->

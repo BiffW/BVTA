@@ -1,11 +1,11 @@
-# BVTA
-A mod for Barotrauma  
+# BVTA RP
+A RP version of BVTA, the only difference is that this version disallow you to put ammunitions on the hotbar slots
 
 This mod overrides every ammunition type for turrets to make them more singleplayer-friendly
 
-* Overall
-  - All ammoboxes and railgun shells can be put in the hotbar slots
-  - Economy changes (mostly cheaper, some more expensive)
+* All
+  - Deconstruction yield changed
+  - Price changed (mostly lowered, some increased)
 
 * Railgun shells
   - Crossover with Backpacks(a high-quality backpack mod). All shells you purchased will be delivered in a heavy crate.
