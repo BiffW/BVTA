@@ -91,7 +91,7 @@
     </Projectile>
   </Item>
   <!-- 铅弹药箱:调整经济,可放快捷栏 -->
-  <Item name="" identifier="chaingunammobox" scale="0.5" tags="chaingunequipment,chaingunammo,ammobox" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="">
+  <Item name="" identifier="chaingunammobox" scale="0.5" tags="chaingunequipment,chaingunammo,ammobox" category="Weapon" linkable="true" botpriority="1" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="">
     <PreferredContainer primary="chaingunammosource" amount="1" mincondition="1" />
     <PreferredContainer primary="ammoboxcontainer" mincondition="1" />
     <!--Ensure that Thalamus always has at least one ammo box to use-->
@@ -124,13 +124,13 @@
     <Holdable canbecombined="true" removeoncombined="false" slots="Any,RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
       <StatValue stattype="MovementSpeed" value="-0.2" />
     </Holdable>
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet" SpawnWithId="chaingunbolt">
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
       <StatusEffect type="OnUse" target="This" condition="-0.20" disabledeltatime="true">
         <RequiredItem items="chaingunbolt" type="Contained" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="This" disabledeltatime="true">
         <SpawnItem identifiers="chaingunbolt" spawnposition="ThisInventory" />
-        <Conditional condition="gt 0"/>
+        <Conditional condition="gt 0" />
       </StatusEffect>
       <Containable items="chaingunbolt" />
     </ItemContainer>
@@ -152,13 +152,13 @@
       <Item identifier="physicorium" mincondition="0.95" />
       <Item identifier="aluminium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+    <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="true">
       <RequiredSkill identifier="weapons" level="55" />
       <RequiredItem identifier="physicorium" />
       <RequiredItem tag="advmunition_core" amount="3" description="fabricationdescription.advmunition_core" />
       <RequiredItem identifier="aluminium" />
     </Fabricate>
-    <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="15">
+    <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
       <RequiredSkill identifier="weapons" level="50" />
       <RequiredItem identifier="physicorium" />
       <RequiredItem tag="advmunition_core" amount="3" description="fabricationdescription.advmunition_core" />
@@ -170,13 +170,13 @@
     <Holdable canbecombined="true" removeoncombined="false" slots="Any,RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
       <StatValue stattype="MovementSpeed" value="-0.2" />
     </Holdable>
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet" SpawnWithId="chaingunboltphysicorium">
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
       <StatusEffect type="OnUse" target="This" condition="-0.20" disabledeltatime="true">
         <RequiredItem items="chaingunboltphysicorium" type="Contained" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="This" disabledeltatime="true">
         <SpawnItem identifiers="chaingunboltphysicorium" spawnposition="ThisInventory" />
-        <Conditional condition="gt 0"/>
+        <Conditional condition="gt 0" />
       </StatusEffect>
       <Containable items="chaingunboltphysicorium" />
     </ItemContainer>
@@ -215,13 +215,13 @@
     <Holdable canbecombined="true" removeoncombined="false" slots="Any,RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
       <StatValue stattype="MovementSpeed" value="-0.2" />
     </Holdable>
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet" SpawnWithId="chaingunboltshredder">
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
       <StatusEffect type="OnUse" target="This" condition="-0.20" disabledeltatime="true">
         <RequiredItem items="chaingunboltshredder" type="Contained" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="This" disabledeltatime="true">
         <SpawnItem identifiers="chaingunboltshredder" spawnposition="ThisInventory" />
-        <Conditional condition="gt 0"/>
+        <Conditional condition="gt 0" />
       </StatusEffect>
       <Containable items="chaingunboltshredder" />
     </ItemContainer>

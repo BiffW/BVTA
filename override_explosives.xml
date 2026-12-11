@@ -5,7 +5,7 @@
         <Upgrade gameversion="0.9.3.0" scale="0.5" />
         <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="0.5" notcampaign="true" notpvp="true" />
         <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" amount="1" spawnprobability="0.1" />
-        <PreferredContainer secondary="armcab" />
+        <PreferredContainer primary="outpostsecarmcab" secondary="armcab,outpostarmcab" />
         <Price baseprice="95" minavailable="4" minleveldifficulty="5">
             <Price storeidentifier="merchantoutpost" multiplier="1.4" minavailable="2" />
             <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -53,7 +53,7 @@
         <Upgrade gameversion="0.9.3.0" scale="0.5" />
         <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="0.5" notcampaign="true" notpvp="true" />
         <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" amount="1" spawnprobability="0.05" />
-        <PreferredContainer secondary="armcab" />
+        <PreferredContainer primary="outpostsecarmcab" secondary="armcab,outpostarmcab" />
         <Price baseprice="160">
             <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.4" />
             <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
@@ -99,8 +99,9 @@
     <!-- 叠氮化合物:提高对巨兽伤害 -->
     <Item name="" identifier="compoundn" category="Weapon,Material" Tags="smallitem,explosive,demolitionsexpert" maxstacksize="32" maxstacksizecharacterinventory="8" Scale="0.5" cargocontaineridentifier="explosivecrate" impactsoundtag="impact_soft">
         <Upgrade gameversion="0.9.3.0" scale="0.5" />
-        <PreferredContainer primary="secarmcab" secondary="armcab" />
+        <PreferredContainer primary="secarmcab,outpostsecarmcab" secondary="armcab,outpostarmcab" />
         <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,piratestoragecab" amount="1" spawnprobability="0.01" />
+        <PreferredContainer secondary="outpoststoragecab" />
         <Price baseprice="150">
             <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.4" />
             <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
@@ -148,8 +149,9 @@
     <!-- 挥发性叠氮化合物:提高对巨兽伤害 -->
     <Item name="" identifier="volatilecompoundn" category="Weapon,Material" Tags="smallitem,explosive,demolitionsexpert" impacttolerance="2" maxstacksize="32" maxstacksizecharacterinventory="8" Scale="0.5" cargocontaineridentifier="explosivecrate" impactsoundtag="impact_soft">
         <Upgrade gameversion="0.9.3.0" scale="0.5" />
-        <PreferredContainer primary="secarmcab" secondary="armcab" />
+        <PreferredContainer primary="secarmcab,outpostsecarmcab" secondary="armcab,outpostarmcab" />
         <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,piratestoragecab" amount="1" spawnprobability="0.01" />
+        <PreferredContainer secondary="outpoststoragecab" />
         <Price baseprice="250" sold="false">
             <Price storeidentifier="merchantoutpost" multiplier="1.4" />
             <Price storeidentifier="merchantcity" multiplier="1.25" />
@@ -199,19 +201,20 @@
         <Upgrade gameversion="0.9.3.0" scale="0.5" />
         <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="0.5" notcampaign="true" notpvp="true" />
         <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" amount="1" spawnprobability="0.02" />
-        <PreferredContainer secondary="armcab" />
-        <Price baseprice="400" sold="false">
+        <PreferredContainer primary="outpostsecarmcab" secondary="armcab,outpostarmcab" />
+        <Price baseprice="400" sold="false" minleveldifficulty="50">
             <Price storeidentifier="merchantoutpost" multiplier="1.4" />
             <Price storeidentifier="merchantcity" multiplier="1.25" />
-            <Price storeidentifier="merchantresearch" multiplier="1.25" />
+            <Price storeidentifier="merchantresearch" minleveldifficulty="35" sold="true" multiplier="1.25" maxavailable="1" />
             <Price storeidentifier="merchantmilitary" sold="true" multiplier="0.9" minavailable="1" />
             <Price storeidentifier="merchantmine" sold="false" />
             <Price storeidentifier="merchantarmory" sold="true" multiplier="0.9" minavailable="1" />
+            <Price storeidentifier="merchantarmoryadvanced" minleveldifficulty="35" sold="true" multiplier="0.9" minavailable="2" />
         </Price>
         <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="960,69,64,56" origin="0.5,0.5" />
         <Sprite texture="Content/Items/Weapons/weapons_new.png" depth="0.55" sourcerect="204,476,50,34" origin="0.5,0.5" />
         <Body width="50" height="30" density="20" />
-        <Fabricate suitablefabricators="fabricator" requiredtime="20">
+        <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="true">
             <RequiredSkill identifier="weapons" level="50" />
             <RequiredItem identifier="c4block" />
             <RequiredItem identifier="incendium" />
